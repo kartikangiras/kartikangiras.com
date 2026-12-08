@@ -1,5 +1,27 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# misc
 .DS_Store
 Thumbs.db
 *.swp
 .idea/
 .vscode/
+*.pem
+
+# debug
+npm-debug.log*
+
+# env files
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
